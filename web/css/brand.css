@@ -687,3 +687,94 @@ html[data-motion="off"] .style-path:hover img {
     flex-wrap: wrap;
   }
 }
+
+/* Página institucional: historia, misión, visión y valores. */
+.brand-page > h1 span {
+  color: #647f2c;
+  font-style: italic;
+  font-weight: 500;
+}
+.brand-story {
+  max-width: 900px;
+  padding: 28px 0 54px;
+  border-bottom: 1px solid var(--line);
+}
+.brand-story h2,
+.brand-values-heading h2 {
+  font-size: clamp(38px, 5vw, 64px);
+  letter-spacing: -0.055em;
+  line-height: 1.02;
+  margin: 18px 0 22px;
+}
+.brand-story p:not(.eyebrow):not(.brand-story-signature) {
+  max-width: 790px;
+  color: #626b60;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+.brand-story-signature {
+  margin-top: 26px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.brand-purpose {
+  padding-block: 62px;
+}
+.brand-purpose article {
+  padding-top: 22px;
+}
+.brand-purpose article .eyebrow {
+  color: #647f2c;
+}
+.brand-purpose h2 {
+  margin: 20px 0 14px;
+  font-size: clamp(30px, 3.2vw, 42px);
+  letter-spacing: -0.045em;
+}
+.brand-values-section {
+  padding-block: 35px 15px;
+}
+.brand-values-heading {
+  max-width: 680px;
+  margin-bottom: 35px;
+}
+.brand-values-heading > p:last-child {
+  color: #626b60;
+  font-size: 15px;
+}
+.brand-page .brand-values {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 30px;
+}
+.brand-page .brand-values article {
+  border-top: 1px solid var(--line);
+  padding: 24px 0 28px;
+}
+.brand-page .brand-values span {
+  color: #647f2c;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+.brand-page .brand-values h3 {
+  font-size: 25px;
+  letter-spacing: -0.04em;
+  margin: 15px 0 10px;
+}
+.brand-page .brand-values p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #626b60;
+}
+@media (max-width: 760px) {
+  .brand-page .brand-values {
+    grid-template-columns: 1fr;
+  }
+  .brand-purpose {
+    padding-block: 40px;
+  }
+  .brand-story {
+    padding-bottom: 38px;
+  }
+}
